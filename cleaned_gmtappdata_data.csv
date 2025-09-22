@@ -1,0 +1,454 @@
+user_id,goal_id,goal_name,NoodPlanText,StarRating,sortOrder,taskName,notes,TijdsDrukNotes,HasTijdsDrukVoorkomen,TaskId,notificationId,hasNotification
+1,-8584833996931500588,Cook spaghetti bolognese for four people,,5,0,Take the recipe,,,False,-8584833996631759198,-1,False
+1,-8584833996931500588,Cook spaghetti bolognese for four people,,5,1,Cook the spaghetti,,,False,-8584833996473182668,-1,False
+1,-8584833996931500588,Cook spaghetti bolognese for four people,,5,2,Bake the meat,,,False,-8584833996379143478,-1,False
+1,-8584833996931500588,Cook spaghetti bolognese for four people,,5,3,Cut the vegetables,,,False,-8584833996269410838,-1,False
+1,-8584833996931500588,Cook spaghetti bolognese for four people,,5,4,Add the veggies,,,False,-8584833996048939408,-1,False
+1,-8584833994888655638,Pack my bag for the holidays,,0,0,Get suitcase,,,False,-8584833994765212738,-1,False
+1,-8584833994354712778,Clean the house,,0,0,Get stuff,,,False,-8584833994269076718,-1,False
+1,-8584713205167211494,Make a rubber ball.,,0,1, Determine the size and type of rubber ball you want to make.,,,False,-8584713205121435938,-1,False
+1,-8584713205167211494,Make a rubber ball.,,0,2," Research the materials needed, such as rubber, a mold, and any additives.",,,False,-8584713205121385937,-1,False
+1,-8584713205167211494,Make a rubber ball.,,0,0, Acquire the necessary materials from a craft or hardware store.,,,False,-8584713205121365942,-1,False
+1,-8584713205167211494,Make a rubber ball.,,0,4, Set up a clean and safe workspace for crafting the ball.,,,False,-8584713205121325939,-1,False
+1,-8584713205167211494,Make a rubber ball.,,0,3, Follow a step-by-step tutorial or guide for making a rubber ball.,,,False,-8584713205121285935,-1,False
+1,-8584713205167211494,Make a rubber ball.,,0,5, Mix the rubber and any additives according to instructions.,,,False,-8584713205121225938,-1,False
+1,-8584713205167211494,Make a rubber ball.,,0,6, Pour or shape the mixture into the mold.,,,False,-8584713205121165935,-1,False
+1,-8584713205167211494,Make a rubber ball.,,0,7, Allow the ball to cure or set for the required amount of time.,,,False,-8584713205121085938,-1,False
+1,-8584713205167211494,Make a rubber ball.,,0,8, Remove the ball from the mold carefully.,,,False,-8584713205120995938,-1,False
+1,-8584713205167211494,Make a rubber ball.,,0,9,10. Test the finished rubber ball for quality and make any adjustments if necessary.,,,False,-8584713205120885936,-1,False
+1,-8584713204165077292,Make sand for a project.,,0,0,1. Define the purpose of making sand: Determine why you want to create sand and what you intend to use it for.,,,False,-8584713204120307640,-1,False
+1,-8584713204165077292,Make sand for a project.,,0,1,"2. Research the process: Look into the methods for making sand, including materials needed and techniques involved.",,,False,-8584713204120267639,-1,False
+1,-8584713204165077292,Make sand for a project.,,0,3,"3. Gather materials: Compile all necessary supplies such as stones, tools, or equipment required to create sand.",,,False,-8584713204120237642,-1,False
+1,-8584713204165077292,Make sand for a project.,,0,2,"4. Choose a location: Select a safe and suitable place for sand-making, considering factors like space and convenience.",,,False,-8584713204120207640,-1,False
+1,-8584713204165077292,Make sand for a project.,,0,4,5. Set a timeline: Establish a realistic timeframe to complete each step of the sand-making process.,,,False,-8584713204120157639,-1,False
+1,-8584713204165077292,Make sand for a project.,,0,5,6. Execute the process: Begin the sand-making process by following the researched methods and using gathered materials.,,,False,-8584713204120107641,-1,False
+1,-8584713204165077292,Make sand for a project.,,0,6,"7. Evaluate results: Assess the quality and quantity of sand produced, and consider any adjustments needed for improvement.",,,False,-8584713204120037642,-1,False
+1,-8584713204165077292,Make sand for a project.,,0,7,"8. Document the experience: Keep notes of what worked well, what didn’t, and any insights gained for future reference.",,,False,-8584713204119967639,-1,False
+1,-8584630181278619398,Get bread Today,,0,0,Decide on a specific time to leave home.,,,False,-8584630181223036158,-1,False
+1,-8584630181278619398,Get bread Today,,0,1,Make a list of the type of bread you want to buy.,,,False,-8584630181223020678,-1,False
+1,-8584630181278619398,Get bread Today,,0,2,Locate the nearest store that sells the bread.,,,False,-8584630181223006718,-1,False
+1,-8584630181278619398,Get bread Today,,0,3,"Prepare any necessary items (money, bag, etc.) for the outing.",,,False,-8584630181222991538,-1,False
+1,-8584630181278619398,Get bread Today,,0,4,Leave home at the chosen time to go get the bread.,,,False,-8584630181222930638,-1,False
+1,-8584630181278619398,Get bread Today,,0,5,Purchase the bread and return home.,,,False,-8584630181222906438,-1,False
+1,-8584611192470890028,Ga naar de dierentuin op 10 maart.,,0,0,Naar mijn vriendin,,,False,-8584611192092835548,-1,False
+1,-8584611192470890028,Ga naar de dierentuin op 10 maart.,,0,1, Plaats een datum voor het bezoek aan de dierentuin op 10 maart.,,,False,-8584611191528759478,-1,False
+1,-8584611192470890028,Ga naar de dierentuin op 10 maart.,,0,2,Nodig uw vriendin uit om mee te gaan.,,,False,-8584611191528680088,-1,False
+1,-8584611192470890028,Ga naar de dierentuin op 10 maart.,,0,3, Bepaal het vervoer naar de dierentuin.,,,False,-8584611191528544238,-1,False
+1,-8584611192470890028,Ga naar de dierentuin op 10 maart.,,0,4, Controleer de openingstijden van de dierentuin.,,,False,-8584611191528478198,-1,False
+1,-8584611192470890028,Ga naar de dierentuin op 10 maart.,,0,5, Koop de toegangskaarten.,,,False,-8584611191528417128,-1,False
+11,-8584441905999824487,first goal ever,,0,0,crazy goal,,,False,-8584441905939568828,-1,False
+11,-8584441905999824487,first goal ever,,0,1,no more goal,,,False,-8584441905886747209,-1,False
+11,-8584441905103480424,second goal,,3,0,another goal,,,False,-8584441905030312540,-1,False
+12,-8584917782833097008,Werken thuis,,0,0,first,,,False,-8584917782773403368,-1,False
+12,-8584917782833097008,Werken thuis,,0,1,second,,,False,-8584917782541345028,-1,False
+12,-8584917782833097008,Werken thuis,,0,2,notes with this,notes,,False,-8584917782405268398,1,True
+12,-8584917782833097008,Werken thuis,,0,3,date here,Test,,False,-8584917782294703008,937,False
+12,-8584913599808570418,Administratie doen,,0,0,Ggddf,,,False,-8584913599725591648,-1,False
+12,-8584913599808570418,Administratie doen,,0,1,Gvv,,,False,-8584913599678420968,-1,False
+12,-8584913599808570418,Administratie doen,,0,2,Bvcg,,,False,-8584884215013057088,-1,False
+12,-8584913599808570418,Administratie doen,,0,3,Cfgcc,,,False,-8584884214971238558,-1,False
+12,-8584913599808570418,Administratie doen,,0,4,Cftdd,,,False,-8584884214922416728,-1,False
+12,-8584913599808570418,Administratie doen,,0,5,Gfdrtcc,,,False,-8584884214877237958,-1,False
+12,-8584913599808570418,Administratie doen,,0,6,Hnbibhg,,,False,-8584884214831759698,-1,False
+12,-8584913599808570418,Administratie doen,,0,7,Hytgvc,,,False,-8584884214788606158,-1,False
+12,-8584913599808570418,Administratie doen,,0,8,Bytdcgg,,,False,-8584884214717690278,-1,False
+12,-8584913599808570418,Administratie doen,,0,9,Gggy hytdv hgfyub hyddvh jugfv jurrcv vuggc butfh hygvv hgf,,,False,-8584884214523000648,-1,False
+12,-8584913599808570418,Administratie doen,,0,10,Vgtf hyer jtdc hfdc,,,False,-8584884214415627038,-1,False
+12,-8584913598655789938,Vliegreis boeken voor 2 personen,,0,0,Bgtf,,,False,-8584913598595572378,-1,False
+12,-8584913422152891008,Naar Chantal in Amsterdam,,0,0,Hvv,,,False,-8584913422099401688,-1,False
+12,-8584913415995260278,Naar dokter,,0,0,Hfdd,,,False,-8584913415918995518,-1,False
+12,-8584913415059506748,Bami maken 4 personen,,0,0,Recept pakken,,,False,-8584913415003306098,-1,False
+12,-8584913415059506748,Bami maken 4 personen,,0,1,Boodschappen doen,,,False,-8584884218020650968,-1,False
+12,-8584913415059506748,Bami maken 4 personen,,0,2,Groente snijden,,,False,-8584884217439140228,-1,False
+12,-8584913415059506748,Bami maken 4 personen,,0,4,Water opzetten voor bami,,,False,-8584884217286927638,-1,False
+12,-8584913415059506748,Bami maken 4 personen,,0,3,Vlees bakken,,,False,-8584884217086870028,-1,False
+12,-8584913415059506748,Bami maken 4 personen,,0,5,Groente toevoegen aan vlees,,,False,-8584884216883479548,-1,False
+12,-8584913415059506748,Bami maken 4 personen,,0,6,Bami koken,,,False,-8584884216780086238,-1,False
+12,-8584913415059506748,Bami maken 4 personen,,0,7,Ei bakken,,,False,-8584884216696094908,-1,False
+12,-8584913415059506748,Bami maken 4 personen,,0,8,Tafel dekken,,,False,-8584884216586730388,-1,False
+12,-8584913414480255098,Badkamer schoonmaken,,0,0,Baking soda en azijn pakken,,,False,-8584913414434080698,-1,False
+12,-8584913414480255098,Badkamer schoonmaken,,0,1,Handschoenen klaarleggen,,,False,-8584884211377296618,-1,False
+12,-8584913414480255098,Badkamer schoonmaken,,0,2,2 eetl soda en 2 kopjes azijn in wc pot,,,False,-8584884211150477928,-1,False
+12,-8584913414480255098,Badkamer schoonmaken,,0,3,Azijn met water 50/50 in spuitfles,,,False,-8584884210874828408,-1,False
+12,-8584913414480255098,Badkamer schoonmaken,,0,4,Spray hiermee douchewand en vloer,,,False,-8584884210694872988,-1,False
+12,-8584913414480255098,Badkamer schoonmaken,,0,5,5 minuten laten intrekken,,,False,-8584884210557686338,-1,False
+12,-8584913414480255098,Badkamer schoonmaken,,0,6,Voeg  heet water toe aan wc pot,,,False,-8584884210316813788,-1,False
+12,-8584623456635202578,Op vakantie met vriendin,,0,0,Bepaal de exacte data in mei waarop je naar Lissabon wilt gaan.,,,False,-8584623456564203328,-1,False
+12,-8584623456635202578,Op vakantie met vriendin,,0,1,Bespreek de reisplannen met je vriendin en zorg ervoor dat ze ook beschikbaar is.,,,False,-8584623456564198618,-1,False
+12,-8584623456635202578,Op vakantie met vriendin,,0,2,Onderzoek en vergelijk vluchtopties naar Lissabon.,,,False,-8584623456564192448,-1,False
+12,-8584623456635202578,Op vakantie met vriendin,,0,3,Boek de vlucht zodra jullie de geschikte optie hebben gevonden.,,,False,-8584623456564184208,-1,False
+12,-8584623456635202578,Op vakantie met vriendin,,0,4,"Zoek naar accommodatie in Lissabon, zoals hotels of appartementen.",,,False,-8584623456564172588,-1,False
+12,-8584623456635202578,Op vakantie met vriendin,,0,5,Reserveer de accommodatie voor de duur van jullie verblijf.,,,False,-8584623456564159438,-1,False
+12,-8584623456635202578,Op vakantie met vriendin,,0,6,Maak een lijst van de musea die je wilt bezoeken in Lissabon.,,,False,-8584623456564143888,-1,False
+12,-8584623456635202578,Op vakantie met vriendin,,0,7,Controleer de openingstijden en eventuele toegangsprijzen van de musea.,,,False,-8584623456564111428,-1,False
+12,-8584623456635202578,Op vakantie met vriendin,,0,8,"Plan een ruwe dagelijkse agenda voor jullie tijd in Lissabon, inclusief museumbezoeken.",,,False,-8584623456564089318,-1,False
+12,-8584623456635202578,Op vakantie met vriendin,,0,9,"Vergeet niet om eventuele transportmiddelen ter plaatse te organiseren, zoals openbaar vervoer of autoverhuur.",,,False,-8584623456564065168,-1,False
+12,-8584623456635202578,Op vakantie met vriendin,,0,10,Pak je spullen en zorg ervoor dat je alles hebt wat je nodig hebt voor de reis.,,,False,-8584623456564038248,-1,False
+12,-8584623456635202578,Op vakantie met vriendin,,0,11,Geniet van je stedentrip naar Lissabon met je vriendin!,,,False,-8584623456564007308,-1,False
+12,-8584623452403440108,bloed prikken bij de huisarts,,0,0,Maak een afspraak bij de huisarts voor het bloedprikken.,,,False,-8584623452331773788,-1,False
+12,-8584623452403440108,bloed prikken bij de huisarts,,0,1,Zorg ervoor dat je alle benodigde informatie voor de afspraak bij de hand hebt (zoals je verzekeringsgegevens en medische geschiedenis).,,,False,-8584623452331769188,-1,False
+12,-8584623452403440108,bloed prikken bij de huisarts,,0,2,"Stel een herinnering in voor de dag van de afspraak, zodat je het niet vergeet.",,,False,-8584623452331763538,-1,False
+12,-8584623452403440108,bloed prikken bij de huisarts,,0,3,Bereid je voor op de afspraak door eventueel een vragenlijst op te stellen over je gezondheid.,,,False,-8584623452331755398,-1,False
+12,-8584623452403440108,bloed prikken bij de huisarts,,0,4,Ga naar de afspraak en zorg ervoor dat je op tijd arriveert.,,,False,-8584623452331744658,-1,False
+12,-8584623452403440108,bloed prikken bij de huisarts,,0,5,"Na het bloedprikken, vraag naar de verwachte termijn voor de uitslagen.",,,False,-8584623452331731328,-1,False
+12,-8584623452403440108,bloed prikken bij de huisarts,,0,6,Volg op de afgesproken manier de uitslagen van je bloedonderzoek.,,,False,-8584623452331715348,-1,False
+12,-8584623452403440108,bloed prikken bij de huisarts,,0,7,Bespreek de uitslagen met je huisarts en stel vragen indien nodig.,,,False,-8584623452331696638,-1,False
+12,-8584623435973139048,Nieuw paspoort aanvragen.,,0,0,Controleer de vereisten voor het aanvragen van een nieuw paspoort.,,,False,-8584623435502816518,-1,False
+12,-8584623435973139048,Nieuw paspoort aanvragen.,,0,1,"Verzamel de benodigde documenten, zoals een identiteitsbewijs en pasfoto.",,,False,-8584623435502804918,-1,False
+12,-8584623435973139048,Nieuw paspoort aanvragen.,,0,2,Maak een afspraak bij het gemeentehuis of de ambassade als het nodig is.,,,False,-8584623435502797658,-1,False
+12,-8584623435973139048,Nieuw paspoort aanvragen.,,0,3,Vul het aanvraagformulier voor het paspoort in.,,,False,-8584623435502786548,-1,False
+12,-8584623435973139048,Nieuw paspoort aanvragen.,,0,4,Dien de aanvraag in en betaal de bijbehorende kosten.,,,False,-8584623435502773668,-1,False
+12,-8584623435973139048,Nieuw paspoort aanvragen.,,0,5,Wacht op de verwerking van de aanvraag en informeer naar de status indien nodig.,,,False,-8584623435502756348,-1,False
+12,-8584623435973139048,Nieuw paspoort aanvragen.,,0,6,Ontvang het nieuwe paspoort en controleer of alle gegevens correct zijn.,,,False,-8584623435502739178,-1,False
+12,-8584621620412841268,Bak een pizza.,,0,0,Zoek een recept voor pizzadeeg en verzamel alle benodigde ingrediënten.,,,False,-8584621620346508968,-1,False
+12,-8584621620412841268,Bak een pizza.,,0,1,Meng de ingrediënten volgens het recept om het deeg te maken.,,,False,-8584621620346496198,-1,False
+12,-8584621620412841268,Bak een pizza.,,0,2,Kneed het deeg totdat het soepel en elastisch is.,,,False,-8584621620346489398,-1,False
+12,-8584621620412841268,Bak een pizza.,,0,3,Laat het deeg rijzen op een warme plek totdat het in omvang is verdubbeld.,,,False,-8584621620346481138,-1,False
+12,-8584621620412841268,Bak een pizza.,,0,4,Verwarm de oven voor op de juiste temperatuur.,,,False,-8584621620346468968,-1,False
+12,-8584621620412841268,Bak een pizza.,,0,5,Rol het deeg uit op een met bloem bestoven oppervlakte.,,,False,-8584621620346456358,-1,False
+12,-8584621620412841268,Bak een pizza.,,0,6,Voeg de gewenste toppings toe aan de uitgerolde pizzabodem.,,,False,-8584621620346441028,-1,False
+12,-8584621620412841268,Bak een pizza.,,0,7,Bak de pizza in de voorverwarmde oven totdat de korst goudbruin is.,,,False,-8584621620346423088,-1,False
+12,-8584621620412841268,Bak een pizza.,,0,8,Laat de pizza enkele minuten afkoelen voordat je het snijdt.,,,False,-8584621620346402498,-1,False
+12,-8584621620412841268,Bak een pizza.,,0,9,Geniet van je zelfgebakken pizza!,,,False,-8584621620346378758,-1,False
+12,-8584621541481764958,Boek vlucht naar Barcelona.,,0,0,Bepaal de gewenste reisdata voor de vlucht naar Barcelona.,,,False,-8584621541425447598,-1,False
+12,-8584621541481764958,Boek vlucht naar Barcelona.,,0,1,Onderzoek de beschikbare luchthavens in de buurt (vertrek- en aankomstluchthaven).,,,False,-8584621541425430748,-1,False
+12,-8584621541481764958,Boek vlucht naar Barcelona.,,0,2,Vergelijk de luchtvaartmaatschappijen en hun tarieven.,,,False,-8584621541425424968,-1,False
+12,-8584621541481764958,Boek vlucht naar Barcelona.,,0,3,Bekijk de beschikbare vluchtopties en kies de beste.,,,False,-8584621541425416758,-1,False
+12,-8584621541481764958,Boek vlucht naar Barcelona.,,0,4,Boek de vlucht en bevestig de details.,,,False,-8584621541425406248,-1,False
+12,-8584621541481764958,Boek vlucht naar Barcelona.,,0,5,Controleer of je paspoort en eventuele Visa-informatie in orde zijn.,,,False,-8584621541425392998,-1,False
+12,-8584621541481764958,Boek vlucht naar Barcelona.,,0,6,Maak een packinglijst en plan je vervoer naar de luchthaven.,,,False,-8584621541425377168,-1,False
+12,-8584621538641956688,Maak spaghetti bolognese vanavond.,,0,0,"Maak een boodschappenlijst met alle ingrediënten voor spaghetti bolognese (gehakt, tomatensaus, uien, kruiden, spaghetti, etc.).",,,False,-8584621538458624708,-1,False
+12,-8584621538641956688,Maak spaghetti bolognese vanavond.,,0,1,Ga naar de supermarkt en koop de ingrediënten op de lijst.,,,False,-8584621538458619918,-1,False
+12,-8584621538641956688,Maak spaghetti bolognese vanavond.,,0,2,Kom thuis en zorg ervoor dat je een schone en georganiseerde werkplek hebt in de keuken.,,,False,-8584621538458614268,-1,False
+12,-8584621538641956688,Maak spaghetti bolognese vanavond.,,0,3,Kook de spaghetti volgens de instructies op de verpakking.,,,False,-8584621538458606418,-1,False
+12,-8584621538641956688,Maak spaghetti bolognese vanavond.,,0,4,"Bereid de bolognesesaus door de uien en het gehakt te bakken, en voeg de tomatensaus en kruiden toe.",,,False,-8584621538458595928,-1,False
+12,-8584621538641956688,Maak spaghetti bolognese vanavond.,,0,5,Laat de saus een tijdje sudderen terwijl de spaghetti kookt.,,,False,-8584621538458583018,-1,False
+12,-8584621538641956688,Maak spaghetti bolognese vanavond.,,0,6,Combineer de gekookte spaghetti met de bolognesesaus en serveer.,,,False,-8584621538458567388,-1,False
+12,-8584621538641956688,Maak spaghetti bolognese vanavond.,,0,7,Geniet van je zelfgemaakte spaghetti bolognese!,,,False,-8584621538458549408,-1,False
+14,-8585174461385011268,Een pasta maaltijd voor 2 personen is om 18:00 uur klaar,,4,1,Snijd de ui en knoflook in kleine stukjes,,,False,-8585174459833278268,-1,False
+14,-8585174461385011268,Een pasta maaltijd voor 2 personen is om 18:00 uur klaar,,4,0,Pak alle spullen doe je nodig hebt (pannen en ingrediënten,,,False,-8585174458578539168,-1,False
+14,-8585159819492949918,Test,,4,0,Gdhsnfjahac,,,False,-8585159819436937988,-1,False
+14,-8585159819492949918,Test,,4,1,Vzvsfahdhqw,,,False,-8585159819395618818,-1,False
+14,-8585159819492949918,Test,,4,2,Bdgagafaq,,,False,-8585159819355274418,-1,False
+14,-8585148545220789748,Test,,0,0,Testw,,,False,-8585148545162791968,-1,False
+14,-8585148545220789748,Test,,0,1,Stap 2,,,False,-8585148545102126738,-1,False
+14,-8585146990276662578,Test,,0,0,Stap 1,,,False,-8585146990228332838,-1,False
+14,-8585146990276662578,Test,,0,1,Stap 2,,,False,-8585146990191666808,-1,False
+14,-8585146957256580788,Hoi ,,0,1,Teste,,,False,-8585146957201576128,-1,False
+14,-8585146957256580788,Hoi ,,0,0,Ufhkhf,,,False,-8585146957159915928,-1,False
+14,-8585111753378421198,Cooking a meal,,4,0,Yshfudhduudh,,,False,-8585111753222395448,-1,False
+14,-8585111753378421198,Cooking a meal,,4,1,Hdgzhsgdudyq,,,False,-8585111753178067358,-1,False
+14,-8585111753378421198,Cooking a meal,,4,2,Hfhdhxdgxgx,,,False,-8585111753141396008,-1,False
+14,-8585056797668188128,HfyufuxhT,,0,0,Hxfzgdyx,,,False,-8585056797609844298,-1,False
+14,-8584948984700364068,"Test test, ",,0,0,Hou hoi,,,False,-8584948984522687718,-1,False
+14,-8584948984700364068,"Test test, ",,0,1,Taak,,,False,-8584948984417680548,-1,False
+14,-8584948984700364068,"Test test, ",,0,2,Test,,,False,-8584948984327017668,2,True
+14,-8584948984700364068,"Test test, ",,0,3,Test,Fskfajxkdksmz,,False,-8584948984234351358,-1,False
+14,-8584948984700364068,"Test test, ",,0,5,Testw,,,False,-8584948984091671328,-1,False
+14,-8584948984700364068,"Test test, ",,0,4,Tedsfddc,,,False,-8584948984006995978,5,True
+14,-8584947244070810908,Hnyhtjtj,,4,0,Jyngn,,,False,-8584947243972447808,-1,False
+14,-8584947244070810908,Hnyhtjtj,,4,1,Yngngkgny,,,False,-8584947243923458308,-1,False
+14,-8584828834294173868,Een pastamaaltijd voor 4 personen is om 18:00 uur klaar,,5,0,Een recept zoeken voor een pastamaaltijd,,,False,-8584828834170820888,-1,False
+14,-8584828834294173868,Een pastamaaltijd voor 4 personen is om 18:00 uur klaar,,5,1,Een lijst met ingrediënten maken passend bij het aantal personen dat komt eten,,,False,-8584828833957482248,-1,False
+14,-8584828834294173868,Een pastamaaltijd voor 4 personen is om 18:00 uur klaar,,5,2,Kijken wat er nog in huis is,,,False,-8584828833871821338,-1,False
+14,-8584828834294173868,Een pastamaaltijd voor 4 personen is om 18:00 uur klaar,,5,3,Een boodschappenlijst maken om de ontbrekende ingrediënten aan te schaffen,,,False,-8584828833644474498,-1,False
+14,-8584828834294173868,Een pastamaaltijd voor 4 personen is om 18:00 uur klaar,,5,4,De boodschappen in huis halen,,,False,-8584828833537474298,-1,False
+14,-8584828834294173868,Een pastamaaltijd voor 4 personen is om 18:00 uur klaar,,5,5,Tijdig om 16:30 uur de ingrediënten klaar zetten.,,,False,-8584828833107439248,6,True
+14,-8584828834294173868,Een pastamaaltijd voor 4 personen is om 18:00 uur klaar,,5,6,"Voorbereiden, bijv groente snijden",,,False,-8584828832966756908,-1,False
+14,-8584828834294173868,Een pastamaaltijd voor 4 personen is om 18:00 uur klaar,,5,7,Afhankelijk van bereidingstijd beginnen met bereiden (45 min voor tijd).,,,False,-8584828832568409518,7,True
+14,-8584828834294173868,Een pastamaaltijd voor 4 personen is om 18:00 uur klaar,,5,8,De maaltijd wordt om 18:00 uur opgediend,,,False,-8584828832414071498,-1,False
+14,-8584683759963973008,Spaghetti koken,,0,0,Koop de groente,,,False,-8584683759848328648,-1,False
+14,-8584683759963973008,Spaghetti koken,,0,1,Snijd de groente,,,False,-8584683759762994058,-1,False
+14,-8584683759963973008,Spaghetti koken,,0,2,Zet water op in de pan,,,False,-8584683759654649088,-1,False
+14,-8584683759963973008,Spaghetti koken,,0,3,Zet een kookwekker,,,False,-8584683759571320968,-1,False
+17,-8584888443178666248,NEW Goal,,0,0,kjsldkfjsalkfjsdf,sadfasfds,,False,-8584888442440139578,-1,False
+17,-8584888443178666248,NEW Goal,,0,1,sfasf,adfasdf,,False,-8584888442330876628,-1,False
+17,-8584888443178666248,NEW Goal,,0,2,adsfasf,,,False,-8584888442276872418,-1,False
+17,-8584888443178666248,NEW Goal,,0,3,ddeeww,,,False,-8584888442193693608,-1,False
+17,-8584888441652877058,Goal x,,4,0,ddd,,,False,-8584888441573621738,-1,False
+17,-8584888441652877058,Goal x,,4,1,sadfas,,,False,-8584888441432220878,-1,False
+17,-8584888441652877058,Goal x,,4,2,ddfdfd,dddfd,,False,-8584888441322160148,-1,False
+17,-8584888441652877058,Goal x,,4,3,eeee,,,False,-8584888441156770688,-1,False
+17,-8584852367096961798,Test,,4,0,Test,,,False,-8584852366989736388,-1,False
+17,-8584852367096961798,Test,,4,1,Fghhh,,,False,-8584852366824074548,-1,False
+17,-8584852367096961798,Test,,4,2,Ffg,,,False,-8584852365185445458,-1,False
+17,-8584737526439136008,make sandwich with cheese and bacon,,0,0,1,,,False,-8584737526336016138,-1,False
+17,-8584737526439136008,make sandwich with cheese and bacon,,0,1,2,,,False,-8584737526274447998,-1,False
+17,-8584737526439136008,make sandwich with cheese and bacon,,0,2,3,,,False,-8584737526209707398,-1,False
+17,-8584676021499440728,I hate ,,0,0,Identify specific areas of dislike that contribute to the overall feeling of hate.,,,False,-8584676021412053538,-1,False
+17,-8584676021499440728,I hate ,,0,3,Reflect on past experiences or triggers related to these areas.,,,False,-8584676021411998428,-1,False
+17,-8584676021499440728,I hate ,,0,1,Set a positive intention to shift mindset regarding these dislikes.,,,False,-8584676021411924258,-1,False
+17,-8584676021499440728,I hate ,,0,2,Research alternative perspectives or solutions for each area of dislike.,,,False,-8584676021411833828,-1,False
+17,-8584676021499440728,I hate ,,0,4,Create an action plan to address or improve these specific areas.,,,False,-8584676021411726958,-1,False
+17,-8584676021499440728,I hate ,,0,5,Practice mindfulness or relaxation techniques to manage emotional responses.,,,False,-8584676021411615698,-1,False
+17,-8584676021499440728,I hate ,,0,6,Engage in positive self-talk and affirmations to counter negative feelings.,,,False,-8584676021411498268,-1,False
+17,-8584676021499440728,I hate ,,0,7,Monitor progress and adjust the plan as necessary over time.,,,False,-8584676021411368758,-1,False
+17,-8584676021499440728,I hate ,,0,8,"Seek support from friends, family, or professionals if feelings persist.",,,False,-8584676021411141688,-1,False
+17,-8584676021499440728,I hate ,,0,9,Celebrate small victories and improvements along the way to encourage ongoing effort.,,,False,-8584676021410985238,-1,False
+17,-8584452081695588498,hello world,,0,0,hello world,,,False,-8584452081492786068,-1,False
+18,-8584829089206567328,boodschappenlijst,,4,0,kijken wat er op is,,,False,-8584829088962392668,-1,False
+18,-8584829089206567328,boodschappenlijst,,4,1,kijken wat er in de aanbieding is,,,False,-8584829088855776178,-1,False
+18,-8584829089206567328,boodschappenlijst,,4,2,bedenken wat we vanavond eten,,,False,-8584829088731679608,-1,False
+18,-8584829089206567328,boodschappenlijst,,4,3,producten die nodig zijn opschrijven,,,False,-8584829088425679348,-1,False
+18,-8584757183453113878,Boodschappen doen,,0,0,Stap 1,,,False,-8584757183313041318,-1,False
+18,-8584757183453113878,Boodschappen doen,,0,1,Stap 2,,,False,-8584757183248690538,-1,False
+18,-8584757183453113878,Boodschappen doen,,0,2,Stap 3,,,False,-8584757183192400108,-1,False
+18,-8584623427624089848,Formuleer een doel.,,0,0,Bepaal specifiek wat je wilt bereiken en waarom het belangrijk voor je is.,,,False,-8584623427537409658,-1,False
+18,-8584623427624089848,Formuleer een doel.,,0,1,Stel een tijdslimiet voor je doel om het meetbaar te maken.,,,False,-8584623427537168288,-1,False
+18,-8584623427624089848,Formuleer een doel.,,0,2,Identificeer de middelen en vaardigheden die je nodig hebt om je doel te bereiken.,,,False,-8584623427537075168,-1,False
+18,-8584623427624089848,Formuleer een doel.,,0,3,Maak een lijst van mogelijke obstakels en bedenk oplossingen om deze te overwinnen.,,,False,-8584623427536966968,-1,False
+18,-8584623427624089848,Formuleer een doel.,,0,5,"Breek het doel op in kleinere, haalbare stappen of mijlpalen.",,,False,-8584623427536837868,-1,False
+18,-8584623427624089848,Formuleer een doel.,,0,4,Stel een actieplan op met deadlines voor elke stap.,,,False,-8584623427536707978,-1,False
+18,-8584623427624089848,Formuleer een doel.,,0,6,Houd je voortgang bij en evalueer regelmatig je stappen en resultaten.,,,False,-8584623427536559118,-1,False
+18,-8584623427624089848,Formuleer een doel.,,0,7,Wees flexibel en pas je plan aan indien nodig om je doel te behalen.,,,False,-8584623427536380018,-1,False
+18,-8584623427624089848,Formuleer een doel.,,0,8,Zoek ondersteuning of feedback van anderen om jezelf gemotiveerd te houden.,,,False,-8584623427536185138,-1,False
+18,-8584623427624089848,Formuleer een doel.,,0,9,"Vier je successen, ongeacht hoe klein, om gemotiveerd te blijven.",,,False,-8584623427535963328,-1,False
+20,-8584884243440426228,Salade van Dijk Marbella,,4,0,Haal:,"Veldsla, Advocado, sesamzaad, mango, zeewier, zalm, whiskey, sesamolie.",,False,-8584884240957604398,-1,False
+20,-8584884243440426228,Salade van Dijk Marbella,,4,2,"Bak sesamzaad, lichtbruin in een pannetje",,,False,-8584884240451948218,-1,False
+20,-8584884243440426228,Salade van Dijk Marbella,,4,3,Doe de sla in een ruime bak,,,False,-8584884240254405668,-1,False
+20,-8584884243440426228,Salade van Dijk Marbella,,4,5,Snij de mango en doe dit bij de sla,,,False,-8584884239951943678,-1,False
+20,-8584884243440426228,Salade van Dijk Marbella,,4,1,Marineer de zalm in whiskey (10 min),,,False,-8584884239530599188,-1,False
+20,-8584884243440426228,Salade van Dijk Marbella,,4,6,Doe sesamzaad in de bak bij  de sla,,,False,-8584884239049487288,-1,False
+20,-8584884243440426228,Salade van Dijk Marbella,,4,4,Doe er een scheut sesamolie overheen,,,False,-8584884238739701178,-1,False
+20,-8584884243440426228,Salade van Dijk Marbella,,4,8,Doe de gemarineerde zalm bij de sla,,,False,-8584884238388763648,-1,False
+20,-8584884243440426228,Salade van Dijk Marbella,,4,7,Drappeer de zeewier erover,,,False,-8584884238125464988,-1,False
+20,-8584884243440426228,Salade van Dijk Marbella,,4,9,Serveer de salade,,,False,-8584884235366421178,-1,False
+20,-8584616184471534908,Kook spaghettisaus.,,3,0," Verzamel de ingrediënten (tomaten, ui, knoflook, kruiden, olie).",,,False,-8584616183152993508,-1,False
+20,-8584616184471534908,Kook spaghettisaus.,,3,1, Snijd de ui en knoflook fijn.,,,False,-8584616183152944228,-1,False
+20,-8584616184471534908,Kook spaghettisaus.,,3,2, Verhit olie in een pan.,,,False,-8584616183152905548,-1,False
+20,-8584616184471534908,Kook spaghettisaus.,,3,3, Fruit de ui en knoflook tot ze glazig zijn.,,,False,-8584616183152865868,-1,False
+20,-8584616184471534908,Kook spaghettisaus.,,3,4, Voeg de tomaten en kruiden toe.,,,False,-8584616183152824168,-1,False
+20,-8584616184471534908,Kook spaghettisaus.,,3,5, Laat de saus sudderen.,,,False,-8584616183152779488,-1,False
+20,-8584616184471534908,Kook spaghettisaus.,,3,6, Proef en pas de smaken aan.,,,False,-8584616183152724388,-1,False
+20,-8584616184471534908,Kook spaghettisaus.,,3,7, Serveer de saus met spaghetti.,,,False,-8584616183152637928,-1,False
+20,-8584615384352065458,Maak een boterham met kaas.,,0,0,Verzamel alle benodigde ingrediënten: brood en kaas.,,,False,-8584615384142392808,-1,False
+20,-8584615384352065458,Maak een boterham met kaas.,,0,1,Pak een schoon bord en een mes.,,,False,-8584615384142346278,-1,False
+20,-8584615384352065458,Maak een boterham met kaas.,,0,2,Neem twee sneden brood en leg ze op het bord.,,,False,-8584615384142311308,-1,False
+20,-8584615384352065458,Maak een boterham met kaas.,,0,3,Snijd de kaas in een geschikte dikte.,,,False,-8584615384142274518,-1,False
+20,-8584615384352065458,Maak een boterham met kaas.,,0,4,Plaats de kaas op een van de sneden brood.,Test,,False,-8584615384142228978,-1,False
+20,-8584615384352065458,Maak een boterham met kaas.,,0,5,Dek de kaas af met de andere snee brood.,,,False,-8584615384142170678,-1,False
+20,-8584615384352065458,Maak een boterham met kaas.,,0,6,Snijd de boterham indien gewenst in tweeën of vier stukken.,,,False,-8584615384142117958,-1,False
+20,-8584615384352065458,Maak een boterham met kaas.,,0,7,Geniet van je boterham met kaas!,,,False,-8584615384142067688,-1,False
+20,-8584573950307715158,Maak een boterham met hagelslag.,,3,1,"Verzamel de benodigde ingrediënten: brood, boter en hagelslag.",,,False,-8584573950183701628,-1,False
+20,-8584573950307715158,Maak een boterham met hagelslag.,,3,0,Pak een snijplank en een mes.,,,False,-8584573950169692378,-1,False
+20,-8584573950307715158,Maak een boterham met hagelslag.,,3,2,Neem twee boterhammen uit de verpakking.,,,False,-8584573950154695588,-1,False
+20,-8584573950307715158,Maak een boterham met hagelslag.,,3,3,Besmeer een boterham met een laagje boter.,,,False,-8584573950138687308,-1,False
+20,-8584573950307715158,Maak een boterham met hagelslag.,,3,4,Strooi hagelslag over de besmeerde boterham.,,,False,-8584573950123687038,-1,False
+20,-8584573950307715158,Maak een boterham met hagelslag.,,3,5,Leg de tweede boterham bovenop de eerste.,,,False,-8584573950108687538,-1,False
+20,-8584573950307715158,Maak een boterham met hagelslag.,,3,6,"Snijd de boterham in twee of vier stukken, indien gewenst.",,,False,-8584573950095346428,-1,False
+20,-8584481525724944198,Tomatensoep maken,,4,0,Verschillende soorten tomaten kopen en bouillion blokjes,,,False,-8584481524849806978,-1,False
+20,-8584481525724944198,Tomatensoep maken,,4,1,Zet pan op vuur,,,False,-8584481524555416918,-1,False
+20,-8584466066607065788,Aanmelden airfryer workshop,,5,0,Stap1,,,False,-8584466066335021348,-1,False
+20,-8584466066607065788,Aanmelden airfryer workshop,,5,1,Stap 2,,,False,-8584466066217341908,-1,False
+20,-8584453120729850608,Koffer pakken,,4,0,Koffer,"2 onderbroeken, 1 t-shirt, sport spullen, toilettas",,False,-8584453119986701968,-1,False
+20,-8584453120729850608,Koffer pakken,,4,1,Gitaar,,,False,-8584453119799004638,-1,False
+38,-8584675231959444238,Maak een ommelet.,,0,0,"Verzamel de benodigde ingrediënten: eieren, zout, peper en eventuele extra ingrediënten zoals groenten of kaas.",,,False,-8584675231857097528,-1,False
+38,-8584675231959444238,Maak een ommelet.,,0,1,Zorg ervoor dat je een pan hebt die geschikt is om in te koken.,,,False,-8584675231857060028,-1,False
+38,-8584675231959444238,Maak een ommelet.,,0,2,Zet de kookbron aan en verwarm de pan op middelhoog vuur.,,,False,-8584675231857024708,-1,False
+38,-8584675231959444238,Maak een ommelet.,,0,3,Breek de eieren in een kom en klop ze goed door met een vork of garde.,,,False,-8584675231856986168,-1,False
+38,-8584675231959444238,Maak een ommelet.,,0,4,Voeg zout en peper toe aan de geklopte eieren naar smaak.,,,False,-8584675231856942648,-1,False
+38,-8584675231959444238,Maak een ommelet.,,0,5,Giet het eimengsel in de verwarmde pan en laat het even stollen.,,,False,-8584675231856844098,-1,False
+38,-8584675231959444238,Maak een ommelet.,,0,6,Voeg eventuele extra ingrediënten toe als de onderkant goudbruin en stevig is.,,,False,-8584675231856798578,-1,False
+38,-8584675231959444238,Maak een ommelet.,,0,7,Vouw de omelet dubbel met een spatel en laat deze nog een korte tijd op het vuur staan.,,,False,-8584675231856744148,-1,False
+38,-8584675231959444238,Maak een ommelet.,,0,8,Serveer de omelet op een bord en geniet ervan!,,,False,-8584675231856687298,-1,False
+38,-8584672498493752648,Boil an egg.,,0,0,"Gather your materials: eggs, a pot, water, and a stove.",,,False,-8584672498443512628,-1,False
+38,-8584672498493752648,Boil an egg.,,0,1,Place the eggs in the pot and cover them with water.,,,False,-8584672498443504118,-1,False
+38,-8584672498493752648,Boil an egg.,,0,2,Put the pot on the stove and turn the heat to high.,,,False,-8584672498443492638,-1,False
+38,-8584672498493752648,Boil an egg.,,0,4,Remove them from the heat and place them in cold water to cool.,,,False,-8584672498443455368,-1,False
+38,-8584672498493752648,Boil an egg.,,0,3," Once the water boils, reduce the heat and let them cook for your desired time (about 4-6 minutes for soft-boiled).",,,False,-8584672497047361378,-1,False
+38,-8584621438968307008,Take a daily shower.,,0,0,"Gather all necessary toiletries (soap, shampoo, towel, etc.).",,,False,-8584621438122691658,-1,False
+38,-8584621438968307008,Take a daily shower.,,0,1,Prepare your shower area by checking the water temperature.,,,False,-8584621438021620708,-1,False
+38,-8584621438968307008,Take a daily shower.,,0,2,Step into the shower and take the time to enjoy it.,,,False,-8584621437931724808,-1,False
+38,-8584621438968307008,Take a daily shower.,,0,3,"After your shower, dry off and get dressed.",,,False,-8584621437900874998,-1,False
+38,-8584620792334134848,Hang painting securely.,,0,0,Decide on the location for the painting.,,,False,-8584620792265944448,-1,False
+38,-8584620792334134848,Hang painting securely.,,0,1,"Gather the necessary tools: drill, drill bit, screws or anchors, and a level.",,,False,-8584620792265924588,-1,False
+38,-8584620792334134848,Hang painting securely.,,0,2,Measure and mark the spot on the wall where you want to drill.,,,False,-8584620792265905468,-1,False
+38,-8584620792334134848,Hang painting securely.,,0,3,Use a level to ensure your marks are straight.,,,False,-8584620792265823378,-1,False
+38,-8584620792334134848,Hang painting securely.,,0,4,Carefully drill a hole into the wall at the marked spot.,,,False,-8584620792265793998,-1,False
+38,-8584620792334134848,Hang painting securely.,,0,5,Insert screws or wall anchors into the drilled hole if needed.,,,False,-8584620792265761618,-1,False
+38,-8584620792334134848,Hang painting securely.,,0,6,Hang the painting securely on the screws or anchors.,,,False,-8584620792265724678,-1,False
+38,-8584620792334134848,Hang painting securely.,,0,7,Step back and ensure it looks straight and is secure.,,,False,-8584620792265687258,-1,False
+38,-8584618127961640998,Get dressed today.,,0,0,Choose the outfit you want to wear.,,,False,-8584618127853900878,-1,False
+38,-8584618127961640998,Get dressed today.,,0,1,Lay it out where you can easily access it.,,,False,-8584618127828811288,-1,False
+38,-8584618127961640998,Get dressed today.,,0,2,"Start with one piece at a time, like your top or pants.",,,False,-8584618127794186948,-1,False
+38,-8584618127961640998,Get dressed today.,,0,3,Put on your shoes last.,,,False,-8584618127767705528,-1,False
+38,-8584618127961640998,Get dressed today.,,0,4,Look in the mirror to see how you feel in the outfit.,,,False,-8584618127738133538,-1,False
+38,-8584618127961640998,Get dressed today.,,0,5,Adjust any items if necessary for comfort or style.,,,False,-8584618127714336148,-1,False
+38,-8584618127961640998,Get dressed today.,,0,6,Celebrate your achievement of getting dressed for the day!,,,False,-8584618127677731728,-1,False
+38,-8584617105887106018,how to take a shower,,0,0,Identify a specific time of day to take a shower.,,,False,-8584617105665357878,-1,False
+38,-8584617105887106018,how to take a shower,,0,1,"Gather necessary supplies (soap, shampoo, towel, etc.) before shower time.",,,False,-8584617105640233438,-1,False
+38,-8584617105887106018,how to take a shower,,0,2,Set a reminder or alarm for the chosen shower time.,,,False,-8584617105611052578,-1,False
+38,-8584617105887106018,how to take a shower,,0,3,Prepare mentally by visualizing the shower experience and the feelings afterward.,,,False,-8584617105573481968,-1,False
+38,-8584617105887106018,how to take a shower,,0,4,Start the shower by turning on the water and adjusting the temperature.,,,False,-8584617105542973528,-1,False
+38,-8584617105887106018,how to take a shower,,0,5,Step into the shower and take your time to wash and clean.,,,False,-8584617105503226738,-1,False
+38,-8584617105887106018,how to take a shower,,0,6,Rinse off thoroughly and turn off the water when finished.,,,False,-8584617105480828578,-1,False
+38,-8584617105887106018,how to take a shower,,0,7,Dry off with a towel and dress in comfortable clothing afterward.,,,False,-8584617105461526418,-1,False
+38,-8584617105887106018,how to take a shower,,0,8,Reflect on how good it feels to achieve the goal of taking a shower.,,,False,-8584617105405878498,-1,False
+38,-8584617105887106018,how to take a shower,,0,9,Repeat the process regularly to establish a routine.,,,False,-8584617105358350948,-1,False
+38,-8584617104439817618,Maak tomatensoep warm.,,0,0, Neem de blik tomatensoep.,,,False,-8584617103366243198,-1,False
+38,-8584617104439817618,Maak tomatensoep warm.,,0,1, Open het blik met een blikopener.,,,False,-8584617103366235318,-1,False
+38,-8584617104439817618,Maak tomatensoep warm.,,0,2, Giet de soep in een kookpot of kom.,,,False,-8584617103366226498,-1,False
+38,-8584617104439817618,Maak tomatensoep warm.,,0,3, Verwarm de soep op een middelmatige temperatuur op het fornuis en roer af en toe.,,,False,-8584617103366212998,-1,False
+38,-8584617104439817618,Maak tomatensoep warm.,,0,4," Laat de soep volledig warm worden, maar laat het niet koken.",,,False,-8584617103366195508,-1,False
+38,-8584617104439817618,Maak tomatensoep warm.,,0,5, Serveer de soep warm in kommen en geniet ervan!,,,False,-8584617103366174838,-1,False
+51,-8584784961707779938,Ik kan zelfstandig een maaltijd bereiden en op tafel zetten.,,3,0,Boodschappen doen,,,False,-8584784961186752168,-1,False
+51,-8584784961707779938,Ik kan zelfstandig een maaltijd bereiden en op tafel zetten.,,3,3,Groenten snijden,,,False,-8584784961007896998,-1,False
+51,-8584784961707779938,Ik kan zelfstandig een maaltijd bereiden en op tafel zetten.,,3,1,Ingrediënten klaarzetten,,,False,-8584784960522988828,-1,False
+51,-8584784961707779938,Ik kan zelfstandig een maaltijd bereiden en op tafel zetten.,,3,4,Vlees kruiden,,,False,-8584784960335423258,-1,False
+51,-8584784961707779938,Ik kan zelfstandig een maaltijd bereiden en op tafel zetten.,,3,2,Aardappelen schillen,,,False,-8584784960173891658,-1,False
+51,-8584784961707779938,Ik kan zelfstandig een maaltijd bereiden en op tafel zetten.,,3,5,Aardappelen opzetten,,,False,-8584784960056756918,-1,False
+51,-8584784961707779938,Ik kan zelfstandig een maaltijd bereiden en op tafel zetten.,,3,8,Tafel dekken,,,False,-8584784959974987708,-1,False
+51,-8584784961707779938,Ik kan zelfstandig een maaltijd bereiden en op tafel zetten.,,3,6,Timer voor aardappelen zetten,,,False,-8584784959495422538,-1,False
+51,-8584784961707779938,Ik kan zelfstandig een maaltijd bereiden en op tafel zetten.,,3,12,Aardappelen afgieten,,,False,-8584784945600585138,-1,False
+51,-8584784961707779938,Ik kan zelfstandig een maaltijd bereiden en op tafel zetten.,,3,7,Zout bij aardappelen doen,,,False,-8584784945337261688,-1,False
+51,-8584784961707779938,Ik kan zelfstandig een maaltijd bereiden en op tafel zetten.,,3,10,Vlees braden,,,False,-8584784945069983408,-1,False
+51,-8584784961707779938,Ik kan zelfstandig een maaltijd bereiden en op tafel zetten.,,3,9,Groenten koken,,,False,-8584784944950859268,-1,False
+51,-8584784961707779938,Ik kan zelfstandig een maaltijd bereiden en op tafel zetten.,,3,13,Aardappelen stampen,,,False,-8584784944705958218,-1,False
+51,-8584784961707779938,Ik kan zelfstandig een maaltijd bereiden en op tafel zetten.,,3,15,Pannen op tafel zetten,,,False,-8584784944415391228,-1,False
+51,-8584784961707779938,Ik kan zelfstandig een maaltijd bereiden en op tafel zetten.,,3,11,Jus maken,,,False,-8584784917454695328,-1,False
+51,-8584784961707779938,Ik kan zelfstandig een maaltijd bereiden en op tafel zetten.,,3,14,Groente mengen met aardappelen,,,False,-8584784917050996808,-1,False
+51,-8584778974751954948,schuur opruimen ,,1,0,tijd vrijplannen,,,False,-8584778974299626688,-1,False
+51,-8584778974751954948,schuur opruimen ,,1,2,deel v schuur leeghalen,,,False,-8584778973972780998,-1,False
+51,-8584778974751954948,schuur opruimen ,,1,3,"spullen sorteren, wat kan weg? wat moet blijven?",,,False,-8584778973709462218,-1,False
+51,-8584778974751954948,schuur opruimen ,,1,4,spullen die weg mogen verzamelen in vuilniszak,,,False,-8584778973479915238,-1,False
+51,-8584778974751954948,schuur opruimen ,,1,5,spullen netjes terugleggen die moeten blijven,,,False,-8584778973288974318,-1,False
+51,-8584778974751954948,schuur opruimen ,,1,1,is het weer geschikt?,,,False,-8584778972181221738,-1,False
+60,-8584745113582489008,een maaltijd koken,,3,0,ruim de werkplek op,,,False,-8584745112718389238,-1,False
+60,-8584745113582489008,een maaltijd koken,,3,2,pak alle benodigde ingrediënten en leg ze klaar. zorg dat je alles in de juiste hoeveelheid klaarlegt aan een kant van het aanrecht.,,,False,-8584745111792949538,-1,False
+60,-8584745113582489008,een maaltijd koken,,3,3,pak al kookgerei en leg het klaar,,,False,-8584745111189256648,-1,False
+60,-8584745113582489008,een maaltijd koken,,3,5,bedenk per onderdeel hoe lang het moet koken of bakken en schrijf dit op. zet in volgorde van lang naar kort,,,False,-8584745110186954498,-1,False
+60,-8584745113582489008,een maaltijd koken,,3,4,als je koude rijst/ramen/pasta nodig hebt. start dan met het koken hiervn. zet een kookwekker.,,,False,-8584745109319429978,-1,False
+60,-8584745113582489008,een maaltijd koken,,3,6,was en/of snijd de ingrediënten en zet apart in bakjes,,,False,-8584745108854778908,-1,False
+60,-8584745113582489008,een maaltijd koken,,3,7,ruim de werkplek op,,,False,-8584745108235422908,-1,False
+60,-8584745113582489008,een maaltijd koken,,3,8,start met koken door de onderdelen van de lijst af te werken. begin met wat het langste duurt. zet per onderdeel een kookwekker.,,,False,-8584745107650324528,-1,False
+60,-8584745113582489008,een maaltijd koken,,3,9,blijf bij het fornuis en roer indien nodig.,,,False,-8584745107412151108,-1,False
+60,-8584745113582489008,een maaltijd koken,,3,10,als het eten gaar is: maak de onderdelen af.,indien onderdelen onverwacht eerder klaar zijn dan de andere onderdelen: fornuis uit en deksel erop.,,False,-8584745106276194928,-1,False
+60,-8584745113582489008,een maaltijd koken,,3,11,zet alle inductiepitten/ grill/ airfryer uit,,,False,-8584745105779738458,-1,False
+60,-8584745113582489008,een maaltijd koken,,3,12,schep het eten op de borden,,,False,-8584745105567583518,-1,False
+60,-8584745113582489008,een maaltijd koken,,3,1,maak een lijst van de ingrediënten,,,False,-8584739040127974588,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,0,kijk op de to do lijst of er nog openstaande taken zijn en prioriteer taken,,,False,-8584743384298318248,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,1,maak een inschatting van de tijdsduur van de to do taken en noteer dit bij de taak,,,False,-8584743383797695418,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,2,geef de to do taken kleurtjes,"op basis van WAT, HOE, HOELANG",,False,-8584743382671427518,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,3,kies de dag die je als eerste gaat plannen,,,False,-8584743382415204308,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,5,indien er afspraken gepland staan: zet de taken over in google agenda,,,False,-8584743382080855408,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,6,bepaal voor elke afspraak de kleur,"op basis van WAT, HOE, HOELANG",,False,-8584743381164324138,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,7,kijk in de google agenda naar de kleurverdeling? is er nog ruimte om activiteiten van de to do lijst te plannen?,"let op, plan nooit twee oranje activiteiten achter elkaar",,False,-8584743379129429018,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,8,plan een of meerdere activiteiten van de to do lijst,,,False,-8584743378866612648,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,9,Controleer de kleurverdeling van de dag. tevreden: ga verder. niet tevreden: schuif de activiteiten.,,,False,-8584743377976032378,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,10,kies de volgende dag die je gaan plannen,,,False,-8584743377769606508,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,4,kijk je agenda of er al afspraken gepland staan,,,False,-8584743376948234198,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,11,kijk in je agenda of er al afspraken gepland staan,,,False,-8584743372058863378,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,12,indien er afspraken gepland staan: zet de afspraken in google agenda,,,False,-8584743371690630558,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,13,bepaal voor elke afspraak de kleur,"op basis van WAT, HOE, HOELANG",,False,-8584743371340230568,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,14,kijk in de google agenda naar de kleurverdeling. is er nog ruimte om een activiteit van de to lijst te plannen?,let op plan nooit twee oranje activiteiten achter elkaar,,False,-8584743369487894188,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,15,plan een of meerdere activiteiten van de to lijst in,,,False,-8584743368886766518,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,16,Controleer de kleurverdeling van de dag. tevreden: ga verder. niet tevreden: verschuif,,,False,-8584743368170200428,-1,False
+60,-8584743384801230158,dagplanning 2 ,,0,17,klaar,,,False,-8584743367097928898,-1,False
+60,-8584707946847541598,video editen ,,0,0,(sorteer de clips in kleur of mappen),,,False,-8584707944280805898,-1,False
+60,-8584707946847541598,video editen ,,0,1,pak de laptop en externe harde schijven.,,,False,-8584707943353885708,-1,False
+60,-8584707946847541598,video editen ,,0,2,doe de loptop aan de stroom+ doe de harde schijven er in.,,,False,-8584707942593333378,-1,False
+60,-8584707946847541598,video editen ,,0,3,lop aan zetten en open de edit programma.,,,False,-8584707941519731808,-1,False
+60,-8584707946847541598,video editen ,,0,4,open dejuiste project of start een op,,,False,-8584707940779376298,-1,False
+60,-8584707946847541598,video editen ,,0,5,editen maar,,,False,-8584707940512029668,-1,False
+74,-8584464015701305088,Zolder opruimen,,0,0,Zolder ooruimen,,,False,-8584464015565294258,-1,False
+74,-8584464015701305088,Zolder opruimen,,0,1,Zolder opruimen,,,False,-8584464015460633738,-1,False
+74,-8584464015701305088,Zolder opruimen,,0,2,Stap 5,,,False,-8584464015408959138,-1,False
+74,-8584463704424168908,"Spaghetti koken voor vier personen, en dit staat om 18:00 uur ‘s avonds klaar op tafel. ",,0,1,Groente snijden,,,False,-8584463703863165398,-1,False
+74,-8584463704424168908,"Spaghetti koken voor vier personen, en dit staat om 18:00 uur ‘s avonds klaar op tafel. ",,0,2,Water opzetten in de pan,,,False,-8584463703710823498,-1,False
+74,-8584463704424168908,"Spaghetti koken voor vier personen, en dit staat om 18:00 uur ‘s avonds klaar op tafel. ",,0,4,"Als het water kookt, de spaghetti in de pan doen.",,,False,-8584463574416046878,-1,False
+74,-8584463704424168908,"Spaghetti koken voor vier personen, en dit staat om 18:00 uur ‘s avonds klaar op tafel. ",,0,5,Olie in de pan doen.,,,False,-8584463574309717638,-1,False
+74,-8584463704424168908,"Spaghetti koken voor vier personen, en dit staat om 18:00 uur ‘s avonds klaar op tafel. ",,0,3,Spaghetti afwegen voor 4 personen.,,,False,-8584463574237048498,-1,False
+74,-8584463704424168908,"Spaghetti koken voor vier personen, en dit staat om 18:00 uur ‘s avonds klaar op tafel. ",,0,6,Fruit de ui en knoflook aan.,,,False,-8584463574147047308,-1,False
+74,-8584463704424168908,"Spaghetti koken voor vier personen, en dit staat om 18:00 uur ‘s avonds klaar op tafel. ",,0,7,Voeg na 2 minuten de groente toe.,,,False,-8584463574079370048,-1,False
+74,-8584463704424168908,"Spaghetti koken voor vier personen, en dit staat om 18:00 uur ‘s avonds klaar op tafel. ",,0,0,Spullen klaarzetten op het aanrecht.,,,False,-8584440325720048308,-1,False
+74,-8584440902185373408,Online sokken bestellen,,5,0,Bepaal bij welke website je de bestelling gaat plaatsen.,,,False,-8584440901571331138,-1,False
+74,-8584440902185373408,Online sokken bestellen,,5,1,Indien nodig: pak je inloggegevens van de website erbij.,,,False,-8584440901406008208,-1,False
+74,-8584440902185373408,Online sokken bestellen,,5,2,Indien op de laptop: pak je betaalgegevens erbij. Indien op de telefoon: zorg dat je de inlogcode van de bankieren app weet.,,,False,-8584440900774970458,-1,False
+74,-8584440902185373408,Online sokken bestellen,,5,3,Open de browser en ga naar de betreffende website.,,,False,-8584440900639965288,-1,False
+74,-8584440902185373408,Online sokken bestellen,,5,4,"Verken de website: waar moet je inloggen, waar staat het winkelmandje, waar is de zoekbalk.",,,False,-8584440900201273238,-1,False
+74,-8584440902185373408,Online sokken bestellen,,5,5,Als je de inloggegevens hebt: log in op de website.,,,False,-8584440899955922378,-1,False
+74,-8584440902185373408,Online sokken bestellen,,5,6,Type het benodigde product in de zoekbalk en klik op “zoek” of druk op enter.,,,False,-8584440899375225758,-1,False
+74,-8584440902185373408,Online sokken bestellen,,5,7,Klik de juiste hoeveelheid van het product aan.,,,False,-8584440899087539928,-1,False
+74,-8584440902185373408,Online sokken bestellen,,5,8,Voeg toe aan het winkelmandje.,,,False,-8584440898958203008,-1,False
+74,-8584440902185373408,Online sokken bestellen,,5,9,Ga naar het winkelmandje.,,,False,-8584440898836859758,-1,False
+74,-8584440902185373408,Online sokken bestellen,,5,10,Controleer het winkelmandje: zitten alle spullen in de juiste hoeveelheid in het winkelmandje?,,,False,-8584440898379836308,-1,False
+74,-8584440902185373408,Online sokken bestellen,,5,11,Indien nog geen account (en nodig): vul de persoonlijke gegevens in.,,,False,-8584440898084484978,-1,False
+74,-8584440902185373408,Online sokken bestellen,,5,12,Kies de juiste betaalmethode.,,,False,-8584440897903807378,-1,False
+74,-8584440902185373408,Online sokken bestellen,,5,13,Controleer alle ingevoerde gegevens en of de juiste betaalmethode gekozen is.,,,False,-8584440896972755058,-1,False
+74,-8584440902185373408,Online sokken bestellen,,5,14,Rond de bestelling af.,,,False,-8584440896831068448,-1,False
+75,-8584440724249943618,Sokken bestellen via internet,,0,0,Bepaal bij welke website je de bestelling gaat plaatsen.,,,False,-8584440724086211868,-1,False
+87,-8584567915900034158,Inpakken op vrijdag.,,0,0,paklijst maken,,,False,-8584567915638554678,-1,False
+87,-8584567915900034158,Inpakken op vrijdag.,,0,1,spullen verzamelen,,,False,-8584567915482771438,-1,False
+87,-8584567915900034158,Inpakken op vrijdag.,,0,2,tijd om missende spullen te pakken,,,False,-8584567915107394878,922,True
+107,-8584490933317622658,Eet gegrilde kip.,,0,0,Kopen,,,False,-8584490932766297168,-1,False
+107,-8584490933317622658,Eet gegrilde kip.,,0,1,Kopen,,,False,-8584490932698979358,-1,False
+107,-8584452299994435888,Ghhhbb,,0,0,Kip,,,False,-8584452299840091208,-1,False
+107,-8584452299994435888,Ghhhbb,,0,1,Kip 2,,,False,-8584452299727769448,-1,False
+107,-8584441121564876428,Diff,,0,0,Banka,,,False,-8584441121460889148,-1,False
+107,-8584440724381749528,Test,,0,0,Test,,,False,-8584440724088770228,-1,False
+114,-8584491095420194068,Zolder: volgende week heb ik beide tafels opgeruimd. ,,0,0,Twee lege dozen en rol vuilniszakken op zolder,,,False,-8584491092674557158,-1,False
+114,-8584491095420194068,Zolder: volgende week heb ik beide tafels opgeruimd. ,,0,1,Maak 4 stapels:                                      1.oud papier 2. vuilnis 3. kringloop 4. later uitzoeken,,,False,-8584491092210341218,-1,False
+114,-8584491095420194068,Zolder: volgende week heb ik beide tafels opgeruimd. ,,0,2,Pak 1 voorwerp van de tafel en besluit weg of niet. Ja: leg in juiste doos of vuilniszak . Nee: berg het op de juiste plek op.,,,False,-8584491087393074728,-1,False
+114,-8584491095420194068,Zolder: volgende week heb ik beide tafels opgeruimd. ,,0,3,Herhaal stap 1 t/m 3 totdat tafel leeg is.,,,False,-8584491085827266438,-1,False
+114,-8584491080455459428,Zolder: de tassen en de dozen onder de tafel zijn uitgezocht en gearchiveerd. ,,0,0,Herhaal stap 1 t/m 3 totdat alles onder de tafel leeg is.,,,False,-8584491080016961288,-1,False
+114,-8584483331811709378,Woonkamer: mijn papieren beneden zijn uitgezocht en gearchiveerd. ,,0,0," Spullen klaarzetten: oudpapierbak, stapeltje A4, stift, ordners, tabbladen en perforator.",,,False,-8584483330407793398,-1,False
+114,-8584483331811709378,Woonkamer: mijn papieren beneden zijn uitgezocht en gearchiveerd. ,,0,1, Open de eerste lade en haal alle papieren eruit.,,,False,-8584483329833934208,-1,False
+114,-8584483331811709378,Woonkamer: mijn papieren beneden zijn uitgezocht en gearchiveerd. ,,0,2, Bekijk per papier of het bewaard moet blijven of gooi het weg.,,,False,-8584483329278218008,-1,False
+114,-8584483331811709378,Woonkamer: mijn papieren beneden zijn uitgezocht en gearchiveerd. ,,0,3, Bewaren: maak stapel met dubbel gevouwen A4 met onderwerp of voeg toe aan bestaande stapel.,,,False,-8584483328226004868,-1,False
+114,-8584483331811709378,Woonkamer: mijn papieren beneden zijn uitgezocht en gearchiveerd. ,,0,4, Herhaal stap 3 t/m 5 tot alle papieren zijn uitgezocht.,,,False,-8584483327537132018,-1,False
+114,-8584483331811709378,Woonkamer: mijn papieren beneden zijn uitgezocht en gearchiveerd. ,,0,5, Wanneer ALLE LADES uitgezocht zijn: bekijk de stapels en bedenk hoeveel ordners je wilt per item.,,,False,-8584483326536133318,-1,False
+114,-8584483331811709378,Woonkamer: mijn papieren beneden zijn uitgezocht en gearchiveerd. ,,0,6," Maak een ordner klaar met de tabbladen. bv. ordner Gezondheid met tab Klimmendaal, Ziekenhuis enz.",,,False,-8584483325416055628,-1,False
+114,-8584483331811709378,Woonkamer: mijn papieren beneden zijn uitgezocht en gearchiveerd. ,,0,7, Stop papieren in ordner achter juiste tabblad.,,,False,-8584483324911515018,-1,False
+114,-8584483331811709378,Woonkamer: mijn papieren beneden zijn uitgezocht en gearchiveerd. ,,0,9, Maak een inhoudsopgave en achterkantje van gevulde map.,,,False,-8584483324226091798,-1,False
+114,-8584483331811709378,Woonkamer: mijn papieren beneden zijn uitgezocht en gearchiveerd. ,,0,8,10. Herhaal stap 7 t/m 9 voor de overige mappen.,,,False,-8584483323692510028,-1,False
+114,-8584461587862969138,OMGAAN met AFLEIDING ,,0,0,Ik wil WEL/NIET de afleiding,,,False,-8584461587141587418,-1,False
+114,-8584461587862969138,OMGAAN met AFLEIDING ,,0,1,NIET de afleiding:                            - maak andere afspraak of zeg      dat je erop terugkomt.                 - Zet in je agenda.,,,False,-8584461584752012518,-1,False
+114,-8584461587862969138,OMGAAN met AFLEIDING ,,0,2,WEL ingaan op afleiding:                   - Stop taak op fijne manier.                    - Schrijf op waar je bent gebleven.,,,False,-8584461583147208618,-1,False
+114,-8584461587862969138,OMGAAN met AFLEIDING ,,0,3,WEL:                                                      - Bedenk hoe je straks je taak weer oppakt.,,,False,-8584461582317038718,-1,False
+114,-8584461587862969138,OMGAAN met AFLEIDING ,,0,4,WEL:                                                      - GA IN OP AFLEIDING.....,,,False,-8584461581828693848,-1,False
+114,-8584461587862969138,OMGAAN met AFLEIDING ,,0,5,WEL:                                                     - Na afleiding EERST mentale helm op.,,,False,-8584461578889479988,-1,False
+114,-8584461587862969138,OMGAAN met AFLEIDING ,,0,6,WEL:                                                     - Stappenplan van je onderbroken taak doornemen.,,,False,-8584461578028592888,-1,False
+114,-8584461587862969138,OMGAAN met AFLEIDING ,,0,7,WEL:                                                     - Waar ben je gebleven?,,,False,-8584461577414145798,-1,False
+114,-8584461587862969138,OMGAAN met AFLEIDING ,,0,8,WEL:                                                      - Pak je taak weer verder op.,,,False,-8584461576924511358,-1,False
+115,-8584487741172133328,De ordners zijn uitgezocht en de onnodige papieren zijn weggegooid,,0,0,Zorg dat iedere ordner een nummer krijgt met een pen/stift,,,False,-8584487740719923348,-1,False
+115,-8584487741172133328,De ordners zijn uitgezocht en de onnodige papieren zijn weggegooid,,0,1,Leg een doos klaar voor oud papier,,,False,-8584487740537848208,-1,False
+115,-8584487741172133328,De ordners zijn uitgezocht en de onnodige papieren zijn weggegooid,,0,2,Zorg dat er een mapje klaar ligt met pen en papier,,,False,-8584487740208685828,-1,False
+115,-8584487741172133328,De ordners zijn uitgezocht en de onnodige papieren zijn weggegooid,,0,4,Pak de eerste map uit de kast die uitgezocht moet worden,,,False,-8584487739988242238,-1,False
+115,-8584487741172133328,De ordners zijn uitgezocht en de onnodige papieren zijn weggegooid,,0,3,Bekijk per papier of het bewaard moet blijven. Zo ja: laat het zitten in de map. Zo nee: leg bij oud papier doos,,,False,-8584487739371606878,-1,False
+115,-8584487741172133328,De ordners zijn uitgezocht en de onnodige papieren zijn weggegooid,,0,5,Herhaal stap 5 totdat de hele map is uitgezocht,,,False,-8584487739171509288,-1,False
+115,-8584487741172133328,De ordners zijn uitgezocht en de onnodige papieren zijn weggegooid,,0,6,Bekijk wat er nog in de map zit en schrijf dit op het papier achter de mapnummer,,,False,-8584487738739628048,-1,False
+115,-8584487741172133328,De ordners zijn uitgezocht en de onnodige papieren zijn weggegooid,,0,7,Ga door met stap 1 t/m 7 totdat alle mappen zijn uitgezocht,,,False,-8584487738546869748,-1,False
+115,-8584478294071887708,De mappen op de laptop herindelen - overzichtelijk maken,,0,0,Dubbele mappen samenvoegen,,,False,-8584478293481578168,-1,False
+115,-8584478294071887708,De mappen op de laptop herindelen - overzichtelijk maken,,0,1,Dubbele bestanden verwijderen (als ze dezelfde grootte hebben),,,False,-8584478292428394148,-1,False
+115,-8584478294071887708,De mappen op de laptop herindelen - overzichtelijk maken,,0,2,Van dubbele bestanden met verschillende groottes beoordelen of een bestand verwijderd kan worden,,,False,-8584478288882589108,-1,False
+115,-8584478294071887708,De mappen op de laptop herindelen - overzichtelijk maken,,0,3,Oude bestanden verwijderen,,,False,-8584478288600483598,-1,False
+115,-8584478294071887708,De mappen op de laptop herindelen - overzichtelijk maken,,0,4,Eventueel map maken met oude bestanden,,,False,-8584478287772387398,-1,False
+115,-8584478294071887708,De mappen op de laptop herindelen - overzichtelijk maken,,0,5,Mappen herindelen,,,False,-8584478285694931658,-1,False
+115,-8584478294071887708,De mappen op de laptop herindelen - overzichtelijk maken,,0,6,Beoordelen of de volgorde logisch is of indien nodig vereenvoudigen,,,False,-8584478283172279638,-1,False
+115,-8584477326259533278,Map GB ontbijt en lunchservice is opgeruimd en alle bestanden zitten in een eigen map ,,0,0,Pak de volgende materialen: laptop - Oplader - Muis,,,False,-8584477324979338998,-1,False
+115,-8584477326259533278,Map GB ontbijt en lunchservice is opgeruimd en alle bestanden zitten in een eigen map ,,0,1,Zet de laptop aan en open je bestanden,,,False,-8584477324718238238,-1,False
+115,-8584477326259533278,Map GB ontbijt en lunchservice is opgeruimd en alle bestanden zitten in een eigen map ,,0,2,Open via de cloud de map : Adryjane Persoonlijk,,,False,-8584477324385415668,-1,False
+115,-8584477326259533278,Map GB ontbijt en lunchservice is opgeruimd en alle bestanden zitten in een eigen map ,,0,3,Open de map: : GB Ontbijt en lunchservice,,,False,-8584477323764428558,-1,False
+115,-8584477326259533278,Map GB ontbijt en lunchservice is opgeruimd en alle bestanden zitten in een eigen map ,,0,4,Klik op ‘gewijzigd op’ totdat de oudste bestanden bovenaan staan,,,False,-8584477323275537878,-1,False
+115,-8584477326259533278,Map GB ontbijt en lunchservice is opgeruimd en alle bestanden zitten in een eigen map ,,0,5,"Ga naar de losse bestanden. Kies of je de eerste wilt houden: zo niet, verwijder het bestand. Zo ja: zet in een map (of maak een map aan)",,,False,-8584477320400114598,-1,False
+115,-8584477326259533278,Map GB ontbijt en lunchservice is opgeruimd en alle bestanden zitten in een eigen map ,,0,6,Herhaal stap 3 t/m 6. Denk ook aan pauze nemen tussendoor.,,,False,-8584477319915872088,-1,False
+115,-8584469360431651838,Zorgen dat alles meekomt naar Empe om het buffet op te stellen ,,0,0,"Meenemen: verlengsnoer, bakplaat, borden, bestek, servetten, schaaltjes, nutella, jam, peper en zout, placemats, messen, snijplanken, lepels",,,False,-8584469351222316558,-1,False
+115,-8584469360431651838,Zorgen dat alles meekomt naar Empe om het buffet op te stellen ,,0,1,"Zaterdagochtend: 60 croissants, 60?mini rozijnenbroodjes, 48 kampioentjes, 50 kaisers, 3 groot wit, 3 groot bruin, 1 extra wit gesneden",,,False,-8584469349164254348,-1,False
+115,-8584469360431651838,Zorgen dat alles meekomt naar Empe om het buffet op te stellen ,,0,2,"40 Eieren koken, rest van de eieren meenemen, spek, beleg 2x kaas en 2x vleeswaren",,,False,-8584469348460236548,-1,False
+115,-8584457971866270788,Klaar zijn om op vakantie te gaan,,5,0,Belle en kippen worden verzorgd door,,,False,-8584457971271662188,-1,False
+115,-8584457971866270788,Klaar zijn om op vakantie te gaan,,5,1,Kloppen alle reisbescheiden?,,,False,-8584457970343855008,-1,False
+115,-8584457971866270788,Klaar zijn om op vakantie te gaan,,5,2,Toch een stoel reserveren?,,,False,-8584457970165103858,-1,False
+115,-8584457971866270788,Klaar zijn om op vakantie te gaan,,5,3,Met Nabette de agenda doorgenomen,,,False,-8584457969844601378,-1,False
+115,-8584457971866270788,Klaar zijn om op vakantie te gaan,,5,4,Koffers klaar zetten,,,False,-8584457969549450648,-1,False
+115,-8584457971866270788,Klaar zijn om op vakantie te gaan,,5,5,Was bijhouden,,,False,-8584457968547312018,-1,False
+115,-8584457971866270788,Klaar zijn om op vakantie te gaan,,5,6,Crediteuren betalen,,,False,-8584457968066404058,-1,False
+115,-8584457971866270788,Klaar zijn om op vakantie te gaan,,5,8,Geld,,,False,-8584457967963990428,-1,False
+115,-8584457971866270788,Klaar zijn om op vakantie te gaan,,5,9,Koffers pakken,,,False,-8584457967517461618,-1,False
+115,-8584457971866270788,Klaar zijn om op vakantie te gaan,,5,10,Rugtassen pakken,,,False,-8584457967388695998,-1,False
+115,-8584457971866270788,Klaar zijn om op vakantie te gaan,,5,7,Online inchecken,,,False,-8584457967133602758,-1,False
+115,-8584457971866270788,Klaar zijn om op vakantie te gaan,,5,11,Welke parkeerplaats?,,,False,-8584457966803099148,-1,False
+133,-8584442022953109948,ik heb de boodschappen voor volgende week in huis,,0,0,lijstje maken,,,False,-8584442022541007298,551,True
+133,-8584442022953109948,ik heb de boodschappen voor volgende week in huis,,0,1,Naar de winkel,,,False,-8584442022322860968,103,True
+138,-8584440129895083868,Op tijd op werk zijn (8:20),,4,2,lunch klaarmaken,,,False,-8584440129032125648,-1,False
+138,-8584440129895083868,Op tijd op werk zijn (8:20),,4,1,aankleden,,,False,-8584440128914431358,-1,False
+138,-8584440129895083868,Op tijd op werk zijn (8:20),,4,0,6:45 opstaan,,,False,-8584440128202364598,-1,False
